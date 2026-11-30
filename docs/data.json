@@ -1,13 +1,13 @@
 {
  "version": "0.6.3",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "tracks": [
   {
    "slug": "summer1",
    "name": "Summer 1",
    "official": {
-    "frames": 22123,
-    "nickname": "Monstrosity"
+    "frames": 22115,
+    "nickname": "Anonymous"
    },
    "runs": [
     {
@@ -150,8 +150,8 @@
    "slug": "winter2",
    "name": "Winter 2",
    "official": {
-    "frames": 26820,
-    "nickname": "heisfast"
+    "frames": 26798,
+    "nickname": "(TAS) vness"
    },
    "runs": [
     {
@@ -186,8 +186,8 @@
    "slug": "winter4",
    "name": "Winter 4",
    "official": {
-    "frames": 19311,
-    "nickname": "SpeedySebas"
+    "frames": 19303,
+    "nickname": "(TAS) vness"
    },
    "runs": [
     {
@@ -276,8 +276,8 @@
    "slug": "desert4",
    "name": "Desert 4",
    "official": {
-    "frames": 21750,
-    "nickname": "Monstrosity"
+    "frames": 21706,
+    "nickname": "(TAS) Downhill"
    },
    "runs": [
     {
