@@ -11,7 +11,7 @@ Built from [`runs/`](runs). One entry per author (their fastest). Ties go to the
 |--:|--:|:--|:--|:--|:--|
 | 1 | **22.010** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [22010-nickita.org.json](runs/summer1/22010-nickita.org.json) |
 
-In-game WR: 22.115 by Anonymous.
+In-game WR: 22.123 by Monstrosity.
 
 <a id="summer2"></a>
 ## Summer 2
@@ -88,7 +88,7 @@ In-game WR: 31.142 by SpeedySebas.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **16.959** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [16959-nickita.org.json](runs/winter1/16959-nickita.org.json) |
 
-In-game WR: 16.999 by Monstrosity.
+In-game WR: 16.959 by JJ 2.
 
 <a id="winter2"></a>
 ## Winter 2
@@ -99,7 +99,7 @@ In-game WR: 16.999 by Monstrosity.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **26.669** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [26669-nickita.org.json](runs/winter2/26669-nickita.org.json) |
 
-In-game WR: 26.798 by (TAS) vness.
+In-game WR: 26.830 by yf savestate.
 
 <a id="winter3"></a>
 ## Winter 3
@@ -121,7 +121,7 @@ In-game WR: 34.389 by SpeedySebas.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **19.246** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [19246-nickita.org.json](runs/winter4/19246-nickita.org.json) |
 
-In-game WR: 19.303 by (TAS) vness.
+In-game WR: 19.311 by SpeedySebas.
 
 <a id="winter5"></a>
 ## Winter 5
@@ -165,7 +165,7 @@ In-game WR: 28.271 by cheesebob (81).
 |--:|--:|:--|:--|:--|:--|
 | 1 | **20.150** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [20150-nickita.org.json](runs/desert3/20150-nickita.org.json) |
 
-In-game WR: 20.302 by The Kroger.
+In-game WR: 20.252 by prajval.
 
 <a id="desert4"></a>
 ## Desert 4
@@ -176,7 +176,7 @@ In-game WR: 20.302 by The Kroger.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **21.640** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [21640-nickita.org.json](runs/desert4/21640-nickita.org.json) |
 
-In-game WR: 21.706 by (TAS) Downhill.
+In-game WR: 21.750 by Monstrosity.
 
 <a id="desert5"></a>
 ## Desert 5

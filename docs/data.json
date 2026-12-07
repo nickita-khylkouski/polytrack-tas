@@ -1,13 +1,13 @@
 {
  "version": "0.6.3",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "tracks": [
   {
    "slug": "summer1",
    "name": "Summer 1",
    "official": {
-    "frames": 22115,
-    "nickname": "Anonymous"
+    "frames": 22123,
+    "nickname": "Monstrosity"
    },
    "runs": [
     {
@@ -132,8 +132,8 @@
    "slug": "winter1",
    "name": "Winter 1",
    "official": {
-    "frames": 16999,
-    "nickname": "Monstrosity"
+    "frames": 16959,
+    "nickname": "JJ 2"
    },
    "runs": [
     {
@@ -150,8 +150,8 @@
    "slug": "winter2",
    "name": "Winter 2",
    "official": {
-    "frames": 26798,
-    "nickname": "(TAS) vness"
+    "frames": 26830,
+    "nickname": "yf savestate"
    },
    "runs": [
     {
@@ -186,8 +186,8 @@
    "slug": "winter4",
    "name": "Winter 4",
    "official": {
-    "frames": 19303,
-    "nickname": "(TAS) vness"
+    "frames": 19311,
+    "nickname": "SpeedySebas"
    },
    "runs": [
     {
@@ -258,8 +258,8 @@
    "slug": "desert3",
    "name": "Desert 3",
    "official": {
-    "frames": 20302,
-    "nickname": "The Kroger"
+    "frames": 20252,
+    "nickname": "prajval"
    },
    "runs": [
     {
@@ -276,8 +276,8 @@
    "slug": "desert4",
    "name": "Desert 4",
    "official": {
-    "frames": 21706,
-    "nickname": "(TAS) Downhill"
+    "frames": 21750,
+    "nickname": "Monstrosity"
    },
    "runs": [
     {
