@@ -1,6 +1,6 @@
 {
  "version": "0.6.3",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "tracks": [
   {
    "slug": "summer1",
@@ -60,8 +60,8 @@
    "slug": "summer4",
    "name": "Summer 4",
    "official": {
-    "frames": 34105,
-    "nickname": "youngfella"
+    "frames": 34083,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -96,8 +96,8 @@
    "slug": "summer6",
    "name": "Summer 6",
    "official": {
-    "frames": 36992,
-    "nickname": "Monstrosity"
+    "frames": 36920,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -114,8 +114,8 @@
    "slug": "summer7",
    "name": "Summer 7",
    "official": {
-    "frames": 31142,
-    "nickname": "SpeedySebas"
+    "frames": 31030,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -132,8 +132,8 @@
    "slug": "winter1",
    "name": "Winter 1",
    "official": {
-    "frames": 16959,
-    "nickname": "JJ 2"
+    "frames": 16999,
+    "nickname": "Monstrosity"
    },
    "runs": [
     {
@@ -150,8 +150,8 @@
    "slug": "winter2",
    "name": "Winter 2",
    "official": {
-    "frames": 26830,
-    "nickname": "yf savestate"
+    "frames": 26669,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -168,8 +168,8 @@
    "slug": "winter3",
    "name": "Winter 3",
    "official": {
-    "frames": 34389,
-    "nickname": "SpeedySebas"
+    "frames": 34221,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -186,8 +186,8 @@
    "slug": "winter4",
    "name": "Winter 4",
    "official": {
-    "frames": 19311,
-    "nickname": "SpeedySebas"
+    "frames": 19254,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -204,8 +204,8 @@
    "slug": "winter5",
    "name": "Winter 5",
    "official": {
-    "frames": 18323,
-    "nickname": "SpeedySebas"
+    "frames": 18156,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -222,8 +222,8 @@
    "slug": "desert1",
    "name": "Desert 1",
    "official": {
-    "frames": 25161,
-    "nickname": "Monstrosity"
+    "frames": 21033,
+    "nickname": "Wilou"
    },
    "runs": [
     {
@@ -240,8 +240,8 @@
    "slug": "desert2",
    "name": "Desert 2",
    "official": {
-    "frames": 28271,
-    "nickname": "cheesebob (81)"
+    "frames": 28155,
+    "nickname": "Nohis"
    },
    "runs": [
     {
@@ -258,8 +258,8 @@
    "slug": "desert3",
    "name": "Desert 3",
    "official": {
-    "frames": 20252,
-    "nickname": "prajval"
+    "frames": 20302,
+    "nickname": "The Kroger"
    },
    "runs": [
     {
