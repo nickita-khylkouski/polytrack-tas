@@ -22,7 +22,7 @@ In-game WR: 22.123 by Monstrosity.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **15.152** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [15152-nickita.org.json](runs/summer2/15152-nickita.org.json) |
 
-In-game WR: 15.178 by SpeedySebas.
+In-game WR: 15.176 by winters###s 12.
 
 <a id="summer3"></a>
 ## Summer 3
@@ -33,7 +33,7 @@ In-game WR: 15.178 by SpeedySebas.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **20.152** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [20152-nickita.org.json](runs/summer3/20152-nickita.org.json) |
 
-In-game WR: 20.276 by SpeedySebas.
+In-game WR: 20.249 by Anonymous.
 
 <a id="summer4"></a>
 ## Summer 4
@@ -44,7 +44,7 @@ In-game WR: 20.276 by SpeedySebas.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **33.992** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [33992-nickita.org.json](runs/summer4/33992-nickita.org.json) |
 
-In-game WR: 34.083 by Nohis.
+In-game WR: 34.105 by youngfella.
 
 <a id="summer5"></a>
 ## Summer 5
@@ -66,7 +66,7 @@ In-game WR: 49.815 by 🇭🇰🦈 Wak3son🦈🇭🇰.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **36.920** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [36920-nickita.org.json](runs/summer6/36920-nickita.org.json) |
 
-In-game WR: 36.920 by Nohis.
+In-game WR: 36.992 by Monstrosity.
 
 <a id="summer7"></a>
 ## Summer 7
@@ -77,7 +77,7 @@ In-game WR: 36.920 by Nohis.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **31.029** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [31029-nickita.org.json](runs/summer7/31029-nickita.org.json) |
 
-In-game WR: 31.030 by Nohis.
+In-game WR: 31.142 by SpeedySebas.
 
 <a id="winter1"></a>
 ## Winter 1
@@ -99,7 +99,7 @@ In-game WR: 16.999 by Monstrosity.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **26.669** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [26669-nickita.org.json](runs/winter2/26669-nickita.org.json) |
 
-In-game WR: 26.669 by Nohis.
+In-game WR: 26.830 by yf savestate.
 
 <a id="winter3"></a>
 ## Winter 3
@@ -110,7 +110,7 @@ In-game WR: 26.669 by Nohis.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **34.219** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [34219-nickita.org.json](runs/winter3/34219-nickita.org.json) |
 
-In-game WR: 34.221 by Nohis.
+In-game WR: 34.389 by SpeedySebas.
 
 <a id="winter4"></a>
 ## Winter 4
@@ -121,7 +121,7 @@ In-game WR: 34.221 by Nohis.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **19.246** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [19246-nickita.org.json](runs/winter4/19246-nickita.org.json) |
 
-In-game WR: 19.254 by Nohis.
+In-game WR: 19.311 by SpeedySebas.
 
 <a id="winter5"></a>
 ## Winter 5
@@ -132,7 +132,7 @@ In-game WR: 19.254 by Nohis.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **18.148** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [18148-nickita.org.json](runs/winter5/18148-nickita.org.json) |
 
-In-game WR: 18.156 by Nohis.
+In-game WR: 18.323 by SpeedySebas.
 
 <a id="desert1"></a>
 ## Desert 1
@@ -143,7 +143,7 @@ In-game WR: 18.156 by Nohis.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **25.009** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [25009-nickita.org.json](runs/desert1/25009-nickita.org.json) |
 
-In-game WR: 21.033 by Wilou.
+In-game WR: 25.161 by Monstrosity.
 
 <a id="desert2"></a>
 ## Desert 2
@@ -154,7 +154,7 @@ In-game WR: 21.033 by Wilou.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **28.062** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [28062-nickita.org.json](runs/desert2/28062-nickita.org.json) |
 
-In-game WR: 28.155 by Nohis.
+In-game WR: 28.271 by cheesebob (81).
 
 <a id="desert3"></a>
 ## Desert 3
