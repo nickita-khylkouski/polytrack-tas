@@ -22,7 +22,7 @@ In-game WR: 22.123 by Monstrosity.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **15.152** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [15152-nickita.org.json](runs/summer2/15152-nickita.org.json) |
 
-In-game WR: 15.176 by winters###s 12.
+In-game WR: 15.178 by SpeedySebas.
 
 <a id="summer3"></a>
 ## Summer 3
@@ -33,7 +33,7 @@ In-game WR: 15.176 by winters###s 12.
 |--:|--:|:--|:--|:--|:--|
 | 1 | **20.152** | [nickita.org](https://github.com/nickita-khylkouski) | 2026-10-26 | input search over the official engine | [20152-nickita.org.json](runs/summer3/20152-nickita.org.json) |
 
-In-game WR: 20.249 by Anonymous.
+In-game WR: 20.276 by SpeedySebas.
 
 <a id="summer4"></a>
 ## Summer 4

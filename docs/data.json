@@ -1,6 +1,6 @@
 {
  "version": "0.6.3",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "tracks": [
   {
    "slug": "summer1",
@@ -24,8 +24,8 @@
    "slug": "summer2",
    "name": "Summer 2",
    "official": {
-    "frames": 15176,
-    "nickname": "winters###s 12"
+    "frames": 15178,
+    "nickname": "SpeedySebas"
    },
    "runs": [
     {
@@ -42,8 +42,8 @@
    "slug": "summer3",
    "name": "Summer 3",
    "official": {
-    "frames": 20249,
-    "nickname": "Anonymous"
+    "frames": 20276,
+    "nickname": "SpeedySebas"
    },
    "runs": [
     {
